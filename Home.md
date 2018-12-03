@@ -26,4 +26,13 @@ With a strongly interdisciplinary approach to our work, DeepMind has brought tog
 
 * **machine learning**
 
+   * the distances between pairs of amino acids 
+   * the angles between chemical bonds that connect those amino acids
+*    scoring functions
+*       separate distribution of distances between every pair of residues in a protein
+*       gradient descent
+*    generative neural network to invent new fragments
+*    master fundamental scientific problems
+*       [Levinthal's paradox](https://en.wikipedia.org/wiki/Levinthal%27s_paradox)
+
 to apply cutting-edge techniques to predict the 3D structure of a protein based solely on its **genetic sequence**.
