@@ -22,6 +22,6 @@ With a strongly interdisciplinary approach to our work, DeepMind has brought tog
 
 **physics**, and 
 
-**machine learning **
+**machine learning**
 
 to apply cutting-edge techniques to predict the 3D structure of a protein based solely on its **genetic sequence**.
