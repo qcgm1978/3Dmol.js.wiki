@@ -4,24 +4,26 @@ Welcome to the 3Dmol.js wiki!
 
 To grasp these:
 
-**molecular visualization**
+# 3Dmol.js
 
-**pdb, sdf, mol2, xyz, and cube formats**
+* **molecular visualization**
 
-**webGL**
+* **pdb, sdf, mol2, xyz, and cube formats**
 
-**parallelized molecular surface computation**
+* **webGL**
 
-https://deepmind.com/blog/alphafold/
+* **parallelized molecular surface computation**
+
+# [alphafold](https://deepmind.com/blog/alphafold/)
 
 Predicting how those chains will fold into the intricate 3D structure of a protein is what’s known as the “**protein folding problem**”.
 
 With a strongly interdisciplinary approach to our work, DeepMind has brought together experts from the fields of 
 
-**structural biology**, 
+* **structural biology**, 
 
-**physics**, and 
+* **physics**, and 
 
-**machine learning**
+* **machine learning**
 
 to apply cutting-edge techniques to predict the 3D structure of a protein based solely on its **genetic sequence**.
